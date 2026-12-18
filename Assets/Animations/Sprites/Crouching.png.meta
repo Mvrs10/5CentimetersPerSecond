@@ -1,0 +1,594 @@
+fileFormatVersion: 2
+guid: b53f9b0754c071143a319fa96cefdbab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3444060371671205496
+    second: Crouching_0
+  - first:
+      213: -1057615462447393477
+    second: Crouching_1
+  - first:
+      213: -5663522114607609903
+    second: Crouching_2
+  - first:
+      213: 2997831035415277291
+    second: Crouching_3
+  - first:
+      213: -8059561970128597527
+    second: Crouching_4
+  - first:
+      213: -5006302233036985611
+    second: Crouching_5
+  - first:
+      213: -4125647068570493223
+    second: Crouching_6
+  - first:
+      213: 2200127239896642027
+    second: Crouching_7
+  - first:
+      213: 2172894683131637481
+    second: Crouching_8
+  - first:
+      213: -2924136339467997828
+    second: Crouching_9
+  - first:
+      213: -6731596693934848209
+    second: Crouching_10
+  - first:
+      213: 5812066370734115385
+    second: Crouching_11
+  - first:
+      213: -5033691133798509133
+    second: Crouching_12
+  - first:
+      213: 3481515210016348228
+    second: Crouching_13
+  - first:
+      213: 8861747123070561879
+    second: Crouching_14
+  - first:
+      213: -4114236815233204498
+    second: Crouching_15
+  - first:
+      213: -3062149163263716076
+    second: Crouching_16
+  - first:
+      213: 7768640450766314710
+    second: Crouching_17
+  - first:
+      213: -6209350435666010463
+    second: Crouching_18
+  - first:
+      213: -8171232261790615202
+    second: Crouching_19
+  - first:
+      213: -1990869456784549930
+    second: Crouching_20
+  - first:
+      213: 9125443126012493796
+    second: Crouching_21
+  - first:
+      213: 2276867033862765642
+    second: Crouching_22
+  - first:
+      213: 9184687005911656742
+    second: Crouching_23
+  - first:
+      213: 5710182471650073289
+    second: Crouching_24
+  - first:
+      213: 1285015003508566899
+    second: Crouching_25
+  - first:
+      213: -3262321972101531407
+    second: Crouching_26
+  - first:
+      213: -2429050930894655280
+    second: Crouching_27
+  - first:
+      213: 5667962363345727370
+    second: Crouching_28
+  - first:
+      213: 8608458125075193171
+    second: Crouching_29
+  - first:
+      213: 2446048228178777365
+    second: Crouching_30
+  - first:
+      213: 3365416454717672194
+    second: Crouching_31
+  - first:
+      213: 5680687564373817601
+    second: Crouching_32
+  - first:
+      213: 4340092032643450164
+    second: Crouching_33
+  - first:
+      213: 6454077407578006290
+    second: Crouching_34
+  - first:
+      213: 4963601413730922445
+    second: Crouching_35
+  - first:
+      213: 6359632094350659428
+    second: Crouching_36
+  - first:
+      213: -7459770472288236877
+    second: Crouching_37
+  - first:
+      213: 3191402685241884667
+    second: Crouching_38
+  - first:
+      213: 782226109615366845
+    second: Crouching_39
+  - first:
+      213: -4515887764964579814
+    second: Crouching_40
+  - first:
+      213: 1487281908327391126
+    second: Crouching_41
+  - first:
+      213: 6883000940099763259
+    second: Crouching_42
+  - first:
+      213: 2183138080169443792
+    second: Crouching_43
+  - first:
+      213: -7825024004961664724
+    second: Crouching_44
+  - first:
+      213: 5240925929483871031
+    second: Crouching_45
+  - first:
+      213: 933860253974063377
+    second: Crouching_46
+  - first:
+      213: 5464701827133258209
+    second: Crouching_47
+  - first:
+      213: -6757565966262158551
+    second: Crouching_48
+  - first:
+      213: 4514502370191223556
+    second: Crouching_49
+  - first:
+      213: 6211802064369918718
+    second: Crouching_50
+  - first:
+      213: 2750538047796456788
+    second: Crouching_51
+  - first:
+      213: 3137594776479299070
+    second: Crouching_52
+  - first:
+      213: -4890910292033614940
+    second: Crouching_53
+  - first:
+      213: -2560520849961078456
+    second: Crouching_54
+  - first:
+      213: -3056069793419742738
+    second: Crouching_55
+  - first:
+      213: 6390911413093213662
+    second: Crouching_56
+  - first:
+      213: -3130282005210358343
+    second: Crouching_57
+  - first:
+      213: -4655275681687053825
+    second: Crouching_58
+  - first:
+      213: -4235619844191413894
+    second: Crouching_59
+  - first:
+      213: -6300133760308017603
+    second: Crouching_60
+  - first:
+      213: -1411159774496977220
+    second: Crouching_61
+  - first:
+      213: -5812885632616586717
+    second: Crouching_62
+  - first:
+      213: -7499324276720279339
+    second: Crouching_63
+  - first:
+      213: 4684959097047254843
+    second: Crouching_64
+  - first:
+      213: 1532067662686778789
+    second: Crouching_65
+  - first:
+      213: -1090586312779124499
+    second: Crouching_66
+  - first:
+      213: 3333115457257503306
+    second: Crouching_67
+  - first:
+      213: -1887304990833501708
+    second: Crouching_68
+  - first:
+      213: 332626000376848054
+    second: Crouching_69
+  - first:
+      213: -5748117715782088877
+    second: Crouching_70
+  - first:
+      213: -3292231342310288128
+    second: Crouching_71
+  - first:
+      213: -1517966347583100811
+    second: Crouching_72
+  - first:
+      213: -2537304352066575779
+    second: Crouching_73
+  - first:
+      213: 6219933012731418436
+    second: Crouching_74
+  - first:
+      213: -8815462747638731306
+    second: Crouching_75
+  - first:
+      213: 8252400441997990390
+    second: Crouching_76
+  - first:
+      213: -2162435301081911136
+    second: Crouching_77
+  - first:
+      213: 1650080331398131821
+    second: Crouching_78
+  - first:
+      213: 9150939861640330919
+    second: Crouching_79
+  - first:
+      213: -966355552940062203
+    second: Crouching_80
+  - first:
+      213: 9030907003831960654
+    second: Crouching_81
+  - first:
+      213: 3335937267827698425
+    second: Crouching_82
+  - first:
+      213: -1604143490115932
+    second: Crouching_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crouching_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889b981e65d3430d0800000000000000
+      internalID: -3444060371671205496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crouching_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35dcd327589251f0800000000000000
+      internalID: -1057615462447393477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crouching_2
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d78e35b4a02761b0800000000000000
+      internalID: -5663522114607609903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crouching_3
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 512
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beea19a817f6a9920800000000000000
+      internalID: 2997831035415277291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crouching_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edcc3de61fa62090800000000000000
+      internalID: -8059561970128597527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crouching_5
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fae591c4aa068ab0800000000000000
+      internalID: -5006302233036985611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crouching_6
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de593989d1ceb6c0800000000000000
+      internalID: -4125647068570493223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crouching_7
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 384
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be133b2611c688e10800000000000000
+      internalID: 2200127239896642027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e066c5a273bf8e45a5b3f6423383709
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":2.0},"gridSpriteSize":{"x":384.0,"y":512.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Crouching_0: -3444060371671205496
+      Crouching_1: -1057615462447393477
+      Crouching_2: -5663522114607609903
+      Crouching_3: 2997831035415277291
+      Crouching_4: -8059561970128597527
+      Crouching_5: -5006302233036985611
+      Crouching_6: -4125647068570493223
+      Crouching_7: 2200127239896642027
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

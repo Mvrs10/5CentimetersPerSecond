@@ -44,6 +44,7 @@ public sealed class CameraController : MonoBehaviour
         // Detect the player's starting zone.
         CurrentZone = player != null ? GetPlayerZone() : startingZone;
         ApplyPosition();
+        UpdateZoneMusic();
     }
 
     /// <summary>
@@ -93,6 +94,20 @@ public sealed class CameraController : MonoBehaviour
 
         CurrentZone = zoneNumber;
         ApplyPosition();
+        UpdateZoneMusic();
+    }
+
+    private void UpdateZoneMusic()
+    {
+        if (CurrentZone == 4)
+        {
+            SoundManager.StopBGM();
+            SoundManager.PlaySound(SoundType.BGM2);
+        }
+        else
+        {
+            SoundManager.StopBGM();
+        }
     }
 
     private void ApplyPosition()

@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
@@ -12,8 +13,17 @@ public class PauseMenu : BasePanel<PauseMenu>
         HideMe();
         Time.timeScale = 1f;
 
-        btnResume.onClick.AddListener(ResumeGame);
-        btnExit.onClick.AddListener(ExitGame);
+        btnResume.onClick.AddListener(() =>
+        {
+            SoundManager.PlaySound(SoundType.CLICK);
+            ResumeGame();
+        });
+
+        btnExit.onClick.AddListener(() =>
+        {
+            SoundManager.PlaySound(SoundType.CLICK);
+            StartCoroutine(ExitApplicationCoroutine());
+        });
     }
 
     private void Update()
@@ -31,7 +41,6 @@ public class PauseMenu : BasePanel<PauseMenu>
         }
     }
 
-
     private void PauseGame()
     {
         ShowMe();
@@ -44,9 +53,11 @@ public class PauseMenu : BasePanel<PauseMenu>
         Time.timeScale = 1f;
     }
 
-    private void ExitGame()
+    private IEnumerator ExitApplicationCoroutine()
     {
         Time.timeScale = 1f;
+
+        yield return new WaitForSeconds(0.5f);
 
         if (Application.isEditor)
         {

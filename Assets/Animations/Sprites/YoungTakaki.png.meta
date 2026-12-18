@@ -1,0 +1,908 @@
+fileFormatVersion: 2
+guid: 998433479395e404faee6cebe9505fa2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 907002679607104912
+    second: YoungTakaki_0
+  - first:
+      213: 7184499521538528603
+    second: YoungTakaki_1
+  - first:
+      213: 1077876422592145806
+    second: YoungTakaki_2
+  - first:
+      213: 4003071652480536617
+    second: YoungTakaki_3
+  - first:
+      213: 5260671364993883416
+    second: YoungTakaki_4
+  - first:
+      213: 8986005549738394924
+    second: YoungTakaki_5
+  - first:
+      213: 9010558896593182309
+    second: YoungTakaki_6
+  - first:
+      213: 4475877157931608429
+    second: YoungTakaki_7
+  - first:
+      213: 4325199604347138168
+    second: YoungTakaki_8
+  - first:
+      213: -9064254598728032708
+    second: YoungTakaki_9
+  - first:
+      213: 927677755190440122
+    second: YoungTakaki_10
+  - first:
+      213: -5482693021054616982
+    second: YoungTakaki_11
+  - first:
+      213: 8518209244759921937
+    second: YoungTakaki_12
+  - first:
+      213: 5065934036967718444
+    second: YoungTakaki_13
+  - first:
+      213: -8586236219275454492
+    second: YoungTakaki_14
+  - first:
+      213: 1792881260125612554
+    second: YoungTakaki_15
+  - first:
+      213: -8825650442124218592
+    second: YoungTakaki_16
+  - first:
+      213: -1603936121330763460
+    second: YoungTakaki_17
+  - first:
+      213: 4510253662284817519
+    second: YoungTakaki_18
+  - first:
+      213: -3601555317049316969
+    second: YoungTakaki_19
+  - first:
+      213: 1997544585348612232
+    second: YoungTakaki_20
+  - first:
+      213: -2591219979592948366
+    second: YoungTakaki_21
+  - first:
+      213: -2360851109233140282
+    second: YoungTakaki_22
+  - first:
+      213: 1137510753867715098
+    second: YoungTakaki_23
+  - first:
+      213: -417123729376553946
+    second: YoungTakaki_24
+  - first:
+      213: 987841211919414917
+    second: YoungTakaki_25
+  - first:
+      213: 6510264821784633002
+    second: YoungTakaki_26
+  - first:
+      213: -844638892918012226
+    second: YoungTakaki_27
+  - first:
+      213: 931989021450822908
+    second: YoungTakaki_28
+  - first:
+      213: 633077540519632032
+    second: YoungTakaki_29
+  - first:
+      213: -1645484346142599972
+    second: YoungTakaki_30
+  - first:
+      213: -2796626089684833733
+    second: YoungTakaki_31
+  - first:
+      213: 1771200705598381610
+    second: YoungTakaki_32
+  - first:
+      213: 6860143134655739547
+    second: YoungTakaki_33
+  - first:
+      213: 5216343326311428965
+    second: YoungTakaki_34
+  - first:
+      213: -5347740977655344904
+    second: YoungTakaki_35
+  - first:
+      213: -1244105358237162402
+    second: YoungTakaki_36
+  - first:
+      213: -4576321346622148917
+    second: YoungTakaki_37
+  - first:
+      213: 8589181534132927099
+    second: YoungTakaki_38
+  - first:
+      213: -5071101029632406855
+    second: YoungTakaki_39
+  - first:
+      213: 3907054202364535635
+    second: YoungTakaki_40
+  - first:
+      213: -7347083801616971555
+    second: YoungTakaki_41
+  - first:
+      213: -3035528351297519075
+    second: YoungTakaki_42
+  - first:
+      213: -8641020977875936846
+    second: YoungTakaki_43
+  - first:
+      213: 6135128460731521627
+    second: YoungTakaki_44
+  - first:
+      213: 4697298544490374844
+    second: YoungTakaki_45
+  - first:
+      213: -4695092440564183870
+    second: YoungTakaki_46
+  - first:
+      213: 406418759266927025
+    second: YoungTakaki_47
+  - first:
+      213: 6991500827188463268
+    second: YoungTakaki_48
+  - first:
+      213: 1132194709664042025
+    second: YoungTakaki_49
+  - first:
+      213: -7854571193620862515
+    second: YoungTakaki_50
+  - first:
+      213: -1018593541201090677
+    second: YoungTakaki_51
+  - first:
+      213: 2963667717347327359
+    second: YoungTakaki_52
+  - first:
+      213: 8889389043533991198
+    second: YoungTakaki_53
+  - first:
+      213: -6013515231113475813
+    second: YoungTakaki_54
+  - first:
+      213: 3884328281039898007
+    second: YoungTakaki_55
+  - first:
+      213: -6243528417389615274
+    second: YoungTakaki_56
+  - first:
+      213: 5466764194481197389
+    second: YoungTakaki_57
+  - first:
+      213: -5289016600894258204
+    second: YoungTakaki_58
+  - first:
+      213: -5570254944333564851
+    second: YoungTakaki_59
+  - first:
+      213: -3437980941049811137
+    second: YoungTakaki_60
+  - first:
+      213: -153949997524450003
+    second: YoungTakaki_61
+  - first:
+      213: -8425467824116131548
+    second: YoungTakaki_62
+  - first:
+      213: -7038058137123055449
+    second: YoungTakaki_63
+  - first:
+      213: -5462020055073521666
+    second: YoungTakaki_64
+  - first:
+      213: -6748105154444083906
+    second: YoungTakaki_65
+  - first:
+      213: 4168223062756140127
+    second: YoungTakaki_66
+  - first:
+      213: 5876622327542097110
+    second: YoungTakaki_67
+  - first:
+      213: 8883029860288870279
+    second: YoungTakaki_68
+  - first:
+      213: -9213491539294871268
+    second: YoungTakaki_69
+  - first:
+      213: -7742790634607516565
+    second: YoungTakaki_70
+  - first:
+      213: 1141537070667457867
+    second: YoungTakaki_71
+  - first:
+      213: 3902040089653036644
+    second: YoungTakaki_72
+  - first:
+      213: 6601391533490190593
+    second: YoungTakaki_73
+  - first:
+      213: 7457866018584537907
+    second: YoungTakaki_74
+  - first:
+      213: -1589938506786891825
+    second: YoungTakaki_75
+  - first:
+      213: -617989038766154986
+    second: YoungTakaki_76
+  - first:
+      213: -4194433193904583919
+    second: YoungTakaki_77
+  - first:
+      213: -5736721107624938438
+    second: YoungTakaki_78
+  - first:
+      213: -8599945896044434840
+    second: YoungTakaki_79
+  - first:
+      213: -6369511075804618141
+    second: YoungTakaki_80
+  - first:
+      213: -3230797090323990839
+    second: YoungTakaki_81
+  - first:
+      213: -1755488429288793933
+    second: YoungTakaki_82
+  - first:
+      213: -3141735956914630474
+    second: YoungTakaki_83
+  - first:
+      213: -1890065357793090893
+    second: YoungTakaki_84
+  - first:
+      213: -1411500482655674103
+    second: YoungTakaki_85
+  - first:
+      213: 6408627285692726397
+    second: YoungTakaki_86
+  - first:
+      213: 4819764934339107378
+    second: YoungTakaki_87
+  - first:
+      213: -8376947373489801465
+    second: YoungTakaki_88
+  - first:
+      213: -3475881271298625116
+    second: YoungTakaki_89
+  - first:
+      213: -6501993920387307565
+    second: YoungTakaki_90
+  - first:
+      213: -1726458333941486840
+    second: YoungTakaki_91
+  - first:
+      213: 9119431248921860330
+    second: YoungTakaki_92
+  - first:
+      213: -161378223341433575
+    second: YoungTakaki_93
+  - first:
+      213: -1533189503890349762
+    second: YoungTakaki_94
+  - first:
+      213: -7136703141333884187
+    second: YoungTakaki_95
+  - first:
+      213: 4502350679538795073
+    second: YoungTakaki_96
+  - first:
+      213: -3250067851438068917
+    second: YoungTakaki_97
+  - first:
+      213: 7205527189781020120
+    second: YoungTakaki_98
+  - first:
+      213: 2804543426508387936
+    second: YoungTakaki_99
+  - first:
+      213: 67117150780731312
+    second: YoungTakaki_100
+  - first:
+      213: 1510758523544673405
+    second: YoungTakaki_101
+  - first:
+      213: 5885961819624943613
+    second: YoungTakaki_102
+  - first:
+      213: 7763409005482852344
+    second: YoungTakaki_103
+  - first:
+      213: -7272637174220446136
+    second: YoungTakaki_104
+  - first:
+      213: 5922699759499870307
+    second: YoungTakaki_105
+  - first:
+      213: -1974383990151105329
+    second: YoungTakaki_106
+  - first:
+      213: -4705377900890916098
+    second: YoungTakaki_107
+  - first:
+      213: -638216408879714985
+    second: YoungTakaki_108
+  - first:
+      213: -2784745071191150651
+    second: YoungTakaki_109
+  - first:
+      213: -373299761267413097
+    second: YoungTakaki_110
+  - first:
+      213: 5326474585650377621
+    second: YoungTakaki_111
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: YoungTakaki_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 683
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0951f40b122569c00800000000000000
+      internalID: 907002679607104912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 683
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55944eef3874b360800000000000000
+      internalID: 7184499521538528603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 683
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89af5045e265fe00800000000000000
+      internalID: 1077876422592145806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 683
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920d9807574cd8730800000000000000
+      internalID: 4003071652480536617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 683
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d9786fbb8a10940800000000000000
+      internalID: 5260671364993883416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 683
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2588d50074b4bc70800000000000000
+      internalID: 8986005549738394924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 342
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e1c23939feb0d70800000000000000
+      internalID: 9010558896593182309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_7
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 342
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d696cc89f828d1e30800000000000000
+      internalID: 4475877157931608429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 342
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87075cfcf12360c30800000000000000
+      internalID: 4325199604347138168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_9
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 342
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e5d19877c453280800000000000000
+      internalID: -9064254598728032708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_10
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 342
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab07828d006cfdc00800000000000000
+      internalID: 927677755190440122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_11
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 342
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ab683febf89e3b0800000000000000
+      internalID: -5482693021054616982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1151d5c3d22c63670800000000000000
+      internalID: 8518209244759921937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_13
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e75098a20dd4640800000000000000
+      internalID: 5065934036967718444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_14
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e75e7086af87d880800000000000000
+      internalID: -8586236219275454492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0aed3ac10891e810800000000000000
+      internalID: 1792881260125612554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_16
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02faa65eeadf48580800000000000000
+      internalID: -8825650442124218592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: YoungTakaki_17
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1
+        width: 256
+        height: 341
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3979ad789cadb9e0800000000000000
+      internalID: -1603936121330763460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d46cd80f7712344448e937b998ced88d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":256.0,"y":341.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      YoungTakaki_0: 907002679607104912
+      YoungTakaki_1: 7184499521538528603
+      YoungTakaki_10: 927677755190440122
+      YoungTakaki_11: -5482693021054616982
+      YoungTakaki_12: 8518209244759921937
+      YoungTakaki_13: 5065934036967718444
+      YoungTakaki_14: -8586236219275454492
+      YoungTakaki_15: 1792881260125612554
+      YoungTakaki_16: -8825650442124218592
+      YoungTakaki_17: -1603936121330763460
+      YoungTakaki_2: 1077876422592145806
+      YoungTakaki_3: 4003071652480536617
+      YoungTakaki_4: 5260671364993883416
+      YoungTakaki_5: 8986005549738394924
+      YoungTakaki_6: 9010558896593182309
+      YoungTakaki_7: 4475877157931608429
+      YoungTakaki_8: 4325199604347138168
+      YoungTakaki_9: -9064254598728032708
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -58,6 +58,11 @@ public sealed class PlayerController : MonoBehaviour
     private IcePlatform currentIcePlatform;
     private MovingPlatform currentMovingPlatform;
 
+    private const float FallSoundDelay = 0.3f;
+
+    private float fallingTime;
+    private bool landedOnGroundOrPlatform;
+
     private void Awake()
     {
         body = GetComponent<Rigidbody2D>();
@@ -116,6 +121,10 @@ public sealed class PlayerController : MonoBehaviour
             queuedCharge = Charge01;
             queuedDirection = moveInput;
             jumpQueued = true;
+
+            if (released)
+                SoundManager.PlaySound(SoundType.JUMP);
+
             CancelCharge();
         }
     }
@@ -125,19 +134,42 @@ public sealed class PlayerController : MonoBehaviour
         bool wasGrounded = IsGrounded;
         bool hasGroundContact = HasGroundContact();
 
+        Vector2 velocity = body.linearVelocity;
+
+        if (!hasGroundContact && velocity.y < 0f)
+            fallingTime += Time.fixedDeltaTime;
+
+        bool landed = hasGroundContact && !wasGrounded;
+
         IsGrounded = hasGroundContact;
 
         if (suppressGroundOnce)
         {
             IsGrounded = false;
             suppressGroundOnce = false;
+            landed = false;
         }
 
         landingTimer = Mathf.Max(0f, landingTimer - Time.fixedDeltaTime);
-        if (IsGrounded && !wasGrounded)
+
+        if (landed)
+        {
             landingTimer = landingLockTime;
 
-        Vector2 velocity = body.linearVelocity;
+            if (landedOnGroundOrPlatform)
+            {
+                if (fallingTime >= FallSoundDelay)
+                    SoundManager.PlaySound(SoundType.FALL);
+                else
+                    SoundManager.PlaySound(SoundType.LAND);
+            }
+
+            fallingTime = 0f;
+        }
+        else if (IsGrounded)
+        {
+            fallingTime = 0f;
+        }
 
         if (jumpQueued)
         {
@@ -197,35 +229,39 @@ public sealed class PlayerController : MonoBehaviour
     {
         currentIcePlatform = null;
         currentMovingPlatform = null;
+        landedOnGroundOrPlatform = false;
+
         int count = body.GetContacts(terrainFilter, contacts);
         bool grounded = false;
 
         for (int i = 0; i < count; i++)
         {
-            if (contacts[i].normal.y >= groundNormalThreshold)
+            if (contacts[i].normal.y < groundNormalThreshold)
+                continue;
+
+            grounded = true;
+            landedOnGroundOrPlatform = true;
+
+            Collider2D platform = contacts[i].collider;
+
+            if (platform != null && platform.attachedRigidbody == body)
             {
-                grounded = true;
-                Collider2D platform = contacts[i].collider;
+                platform = contacts[i].otherCollider;
+            }
 
-                if (platform != null && platform.attachedRigidbody == body)
-                {
-                    platform = contacts[i].otherCollider;
-                }
+            if (platform == null)
+                continue;
 
-                if (platform != null)
-                {
-                    IcePlatform ice = platform.GetComponent<IcePlatform>();
-                    if (ice!= null)
-                    {
-                        currentIcePlatform = ice;
-                    }
+            IcePlatform ice = platform.GetComponentInParent<IcePlatform>();
+            if (ice != null)
+            {
+                currentIcePlatform = ice;
+            }
 
-                    MovingPlatform movingPlatform = platform.GetComponent<MovingPlatform>();
-                    if (movingPlatform != null)
-                    {
-                        currentMovingPlatform = movingPlatform;
-                    }
-                }
+            MovingPlatform movingPlatform = platform.GetComponentInParent<MovingPlatform>();
+            if (movingPlatform != null)
+            {
+                currentMovingPlatform = movingPlatform;
             }
         }
 
@@ -258,6 +294,8 @@ public sealed class PlayerController : MonoBehaviour
         {
             velocity.x = -incomingVelocity.x * wallBounceRetention;
             lastWallBounceTime = Time.fixedTime;
+
+            SoundManager.PlaySound(SoundType.BOUNCE);
         }
         body.linearVelocity = velocity;
     }

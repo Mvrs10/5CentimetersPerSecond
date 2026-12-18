@@ -1,33 +1,54 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+
 public class WinMenu : BasePanel<WinMenu>
 {
     [SerializeField] private Button btnMainMenu;
     [SerializeField] private Button btnExit;
 
-    void Start()
+    private void Start()
     {
         HideMe();
+
         btnMainMenu.onClick.AddListener(() =>
         {
-            Time.timeScale = 1f;
-            SceneManager.LoadScene("MainMenu");
-            HideMe();
+            SoundManager.StopBGM();
+            SoundManager.PlaySound(SoundType.CLICK);
+            StartCoroutine(LoadMainMenuCoroutine());
         });
 
         btnExit.onClick.AddListener(() =>
         {
-            if (Application.isEditor)
-            {
-#if UNITY_EDITOR
-                UnityEditor.EditorApplication.isPlaying = false;
-#endif
-            }
-            else
-            {
-                Application.Quit();
-            }
+            SoundManager.PlaySound(SoundType.CLICK);
+            StartCoroutine(ExitApplicationCoroutine());
         });
+    }
+
+    private IEnumerator LoadMainMenuCoroutine()
+    {
+        Time.timeScale = 1f;
+
+        yield return new WaitForSeconds(0.5f);
+
+        SceneManager.LoadScene("MainMenu");
+        HideMe();
+    }
+
+    private IEnumerator ExitApplicationCoroutine()
+    {
+        yield return new WaitForSeconds(0.5f);
+
+        if (Application.isEditor)
+        {
+#if UNITY_EDITOR
+            UnityEditor.EditorApplication.isPlaying = false;
+#endif
+        }
+        else
+        {
+            Application.Quit();
+        }
     }
 }
