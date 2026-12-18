@@ -4,7 +4,7 @@ using UnityEngine;
 public class WindZone2 : MonoBehaviour
 {
     [Header("Wind Settings")]
-    [SerializeField] private float windStrength = 3f;
+    [SerializeField] private float windStrength = 5f;
 
     private BoxCollider2D windCollider;
     

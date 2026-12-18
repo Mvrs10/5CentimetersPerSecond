@@ -35,9 +35,15 @@ public sealed class PlayerController : MonoBehaviour
 
     [SerializeField] private CameraController cameraController;
 
+    private PlayerAnimationController playerAnimation;
+
     public bool IsGrounded { get; private set; }
     public bool IsCharging { get; private set; }
+    public bool IsBouncing { get; private set; }
+    public float FallingTime => fallingTime;
     public float Charge01 => Mathf.Clamp01(chargeTime / fullChargeTime);
+
+    [SerializeField, Min(0f)] private float bounceAnimationTime = 0.15f;
 
     private Rigidbody2D body;
     private readonly ContactPoint2D[] contacts = new ContactPoint2D[32];
@@ -62,6 +68,7 @@ public sealed class PlayerController : MonoBehaviour
 
     private float fallingTime;
     private bool landedOnGroundOrPlatform;
+    private float bounceTimer;
 
     private void Awake()
     {
@@ -89,6 +96,9 @@ public sealed class PlayerController : MonoBehaviour
 
         if (cameraController == null)
             cameraController = FindFirstObjectByType<CameraController>();
+
+        if (playerAnimation == null)
+            playerAnimation = GetComponentInChildren<PlayerAnimationController>();
     }
 
     private void Update()
@@ -131,6 +141,9 @@ public sealed class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+        bounceTimer = Mathf.Max(0f, bounceTimer - Time.fixedDeltaTime);
+        IsBouncing = bounceTimer > 0f;
+
         bool wasGrounded = IsGrounded;
         bool hasGroundContact = HasGroundContact();
 
@@ -286,7 +299,7 @@ public sealed class PlayerController : MonoBehaviour
 
         Vector2 velocity = body.linearVelocity;
         if (ceilingContact && incomingVelocity.y > 0f)
-            velocity.y = Mathf.Min(velocity.y, 0f);
+            velocity.y = 0f;
 
         if (!floorContact && !IsGrounded && wallNormal != Vector2.zero &&
             incomingVelocity.x * wallNormal.x < -0.01f &&
@@ -294,6 +307,9 @@ public sealed class PlayerController : MonoBehaviour
         {
             velocity.x = -incomingVelocity.x * wallBounceRetention;
             lastWallBounceTime = Time.fixedTime;
+
+            bounceTimer = bounceAnimationTime;
+            IsBouncing = true;
 
             SoundManager.PlaySound(SoundType.BOUNCE);
         }
@@ -336,6 +352,8 @@ public sealed class PlayerController : MonoBehaviour
         jumpArmed = false;
         moveInput = 0f;
         IsGrounded = false;
+        IsBouncing = false;
+        bounceTimer = 0f;
     }
 
     private void OnApplicationFocus(bool focused)
