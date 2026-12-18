@@ -30,6 +30,7 @@ public class MovingPlatform : MonoBehaviour
 
     protected Coroutine movementCoroutine;
     protected Rigidbody2D rb;
+    protected SpriteRenderer rocketSpriteRenderer;
 
     [SerializeField]
     protected bool isMoving;
@@ -41,6 +42,16 @@ public class MovingPlatform : MonoBehaviour
     protected virtual void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+
+        if (CompareTag("Rocket"))
+        {
+            Transform visual = transform.Find("Visual");
+
+            if (visual != null)
+            {
+                rocketSpriteRenderer = visual.GetComponent<SpriteRenderer>();
+            }
+        }
 
         worldWayPoints.Clear();
 
@@ -116,6 +127,7 @@ public class MovingPlatform : MonoBehaviour
                     movementCoroutine = null;
                     yield break;
                 }
+
                 if (isPaused)
                 {
                     CurrentVelocity = Vector2.zero;
@@ -124,10 +136,15 @@ public class MovingPlatform : MonoBehaviour
                 }
 
                 Vector2 prevPos = rb.position;
-                Vector2 newPos = Vector2.MoveTowards(prevPos, target, moveSpeed * Time.fixedDeltaTime);
+                Vector2 newPos = Vector2.MoveTowards(
+                    prevPos,
+                    target,
+                    moveSpeed * Time.fixedDeltaTime);
 
                 rb.MovePosition(newPos);
                 CurrentVelocity = (newPos - prevPos) / Time.fixedDeltaTime;
+
+                UpdateRocketFlip(CurrentVelocity);
 
                 yield return waitForFixed;
             }
@@ -136,6 +153,7 @@ public class MovingPlatform : MonoBehaviour
             CurrentVelocity = Vector2.zero;
 
             float waitTime = 0f;
+
             while (waitTime < waitDurationAtWayPoint)
             {
                 if (!isMoving)
@@ -143,10 +161,12 @@ public class MovingPlatform : MonoBehaviour
                     movementCoroutine = null;
                     yield break;
                 }
+
                 if (!isPaused)
                 {
                     waitTime += Time.fixedDeltaTime;
                 }
+
                 yield return waitForFixed;
             }
 
@@ -177,5 +197,16 @@ public class MovingPlatform : MonoBehaviour
         }
 
         currentWaypointIdx += direction;
+    }
+
+    protected virtual void UpdateRocketFlip(Vector2 velocity)
+    {
+        if (rocketSpriteRenderer == null ||
+            Mathf.Abs(velocity.x) <= 0.001f)
+        {
+            return;
+        }
+
+        rocketSpriteRenderer.flipX = velocity.x < 0f;
     }
 }

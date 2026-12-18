@@ -8976,6 +8976,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Platform1_8
       objectReference: {fileID: 0}
+    - target: {fileID: 312479336271449553, guid: bacd1a31356c1f54a81a2ca0fbdd4804, type: 3}
+      propertyPath: m_TagString
+      value: Rocket
+      objectReference: {fileID: 0}
     - target: {fileID: 6024618713587217757, guid: bacd1a31356c1f54a81a2ca0fbdd4804, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.73731077
