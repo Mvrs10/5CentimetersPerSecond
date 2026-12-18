@@ -1,0 +1,2840 @@
+fileFormatVersion: 2
+guid: b9855b17547a5fe41ab14219385175d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5199873979090587316
+    second: Fall2_0
+  - first:
+      213: -8804638842571993359
+    second: Fall2_1
+  - first:
+      213: 7205237145009971199
+    second: Fall2_2
+  - first:
+      213: -7032947845948998957
+    second: Fall2_3
+  - first:
+      213: -6947107820899880087
+    second: Fall2_4
+  - first:
+      213: 7321876467120721918
+    second: Fall2_5
+  - first:
+      213: 4224562687497946229
+    second: Fall2_6
+  - first:
+      213: 8272880023879324862
+    second: Fall2_7
+  - first:
+      213: 8013665673546588021
+    second: Fall2_8
+  - first:
+      213: -7725666507973346885
+    second: Fall2_9
+  - first:
+      213: -8271221829898622550
+    second: Fall2_10
+  - first:
+      213: 1378768677801590714
+    second: Fall2_11
+  - first:
+      213: -8447818754466452039
+    second: Fall2_12
+  - first:
+      213: 8949260327981991544
+    second: Fall2_13
+  - first:
+      213: 2887686335710523360
+    second: Fall2_14
+  - first:
+      213: -3082007161693798041
+    second: Fall2_15
+  - first:
+      213: -957277682808283695
+    second: Fall2_16
+  - first:
+      213: -4066858406336310110
+    second: Fall2_17
+  - first:
+      213: 2398056062143606977
+    second: Fall2_18
+  - first:
+      213: -5047864707075574991
+    second: Fall2_19
+  - first:
+      213: -287527449195363591
+    second: Fall2_20
+  - first:
+      213: -4299963250946067926
+    second: Fall2_21
+  - first:
+      213: 60591777584708155
+    second: Fall2_22
+  - first:
+      213: -7371988764985099949
+    second: Fall2_23
+  - first:
+      213: 7668682846542480317
+    second: Fall2_24
+  - first:
+      213: -925217808685111815
+    second: Fall2_25
+  - first:
+      213: 4108630444789764950
+    second: Fall2_26
+  - first:
+      213: -8466780102646848340
+    second: Fall2_27
+  - first:
+      213: 5102555238823063232
+    second: Fall2_28
+  - first:
+      213: 4901026129099038833
+    second: Fall2_29
+  - first:
+      213: -3993642105773514399
+    second: Fall2_30
+  - first:
+      213: 7155073284447584089
+    second: Fall2_31
+  - first:
+      213: -8579900937823139728
+    second: Fall2_32
+  - first:
+      213: 7798858658844358674
+    second: Fall2_33
+  - first:
+      213: -7391594850554548304
+    second: Fall2_34
+  - first:
+      213: -6015984004926651761
+    second: Fall2_35
+  - first:
+      213: -1183263869300251654
+    second: Fall2_36
+  - first:
+      213: 3874967086327015859
+    second: Fall2_37
+  - first:
+      213: 5723290021543959019
+    second: Fall2_38
+  - first:
+      213: 7079549852978112616
+    second: Fall2_39
+  - first:
+      213: -5864224740130713295
+    second: Fall2_40
+  - first:
+      213: 2858528032245565490
+    second: Fall2_41
+  - first:
+      213: 7461113071282761599
+    second: Fall2_42
+  - first:
+      213: -927980128508040731
+    second: Fall2_43
+  - first:
+      213: 8315845578145837125
+    second: Fall2_44
+  - first:
+      213: 3616218041755952024
+    second: Fall2_45
+  - first:
+      213: -4916655216560689093
+    second: Fall2_46
+  - first:
+      213: -6697087130696685092
+    second: Fall2_47
+  - first:
+      213: 8464791385489273259
+    second: Fall2_48
+  - first:
+      213: -7707368904235859904
+    second: Fall2_49
+  - first:
+      213: -9144986470377336651
+    second: Fall2_50
+  - first:
+      213: -7385142671006991037
+    second: Fall2_51
+  - first:
+      213: -6898431892395999429
+    second: Fall2_52
+  - first:
+      213: -5628538417664090800
+    second: Fall2_53
+  - first:
+      213: -6512660897987001308
+    second: Fall2_54
+  - first:
+      213: -8994788431740478564
+    second: Fall2_55
+  - first:
+      213: -5333809552658813136
+    second: Fall2_56
+  - first:
+      213: -4117587966293597555
+    second: Fall2_57
+  - first:
+      213: 5243824617942630531
+    second: Fall2_58
+  - first:
+      213: -8442208293465552114
+    second: Fall2_59
+  - first:
+      213: -4297167261977898562
+    second: Fall2_60
+  - first:
+      213: -8353114303934566748
+    second: Fall2_61
+  - first:
+      213: -2073931673370855284
+    second: Fall2_62
+  - first:
+      213: -1338599024322155843
+    second: Fall2_63
+  - first:
+      213: 1130572514527817966
+    second: Fall2_64
+  - first:
+      213: 3980017549728291396
+    second: Fall2_65
+  - first:
+      213: 8127300232618490583
+    second: Fall2_66
+  - first:
+      213: -6263234903798850365
+    second: Fall2_67
+  - first:
+      213: 4907714376494898743
+    second: Fall2_68
+  - first:
+      213: 4011245442941160000
+    second: Fall2_69
+  - first:
+      213: -3976476867377055705
+    second: Fall2_70
+  - first:
+      213: 1608429912190249576
+    second: Fall2_71
+  - first:
+      213: -8167534393371793939
+    second: Fall2_72
+  - first:
+      213: -8391425775954712585
+    second: Fall2_73
+  - first:
+      213: 7864691375246804533
+    second: Fall2_74
+  - first:
+      213: 3923388769871027088
+    second: Fall2_75
+  - first:
+      213: 2537212473502440349
+    second: Fall2_76
+  - first:
+      213: -3038708610542704849
+    second: Fall2_77
+  - first:
+      213: 1169244407329782924
+    second: Fall2_78
+  - first:
+      213: -9157877694876880683
+    second: Fall2_79
+  - first:
+      213: 7130346631400656382
+    second: Fall2_80
+  - first:
+      213: -510710890090497219
+    second: Fall2_81
+  - first:
+      213: 8935145548905488884
+    second: Fall2_82
+  - first:
+      213: 5079246459713885507
+    second: Fall2_83
+  - first:
+      213: 5321694479119249542
+    second: Fall2_84
+  - first:
+      213: 1812859822099985374
+    second: Fall2_85
+  - first:
+      213: -4230118390031408741
+    second: Fall2_86
+  - first:
+      213: -1403667823786336768
+    second: Fall2_87
+  - first:
+      213: -6018372594105134145
+    second: Fall2_88
+  - first:
+      213: 4527139296148763311
+    second: Fall2_89
+  - first:
+      213: -3184777284704716539
+    second: Fall2_90
+  - first:
+      213: 4344753381262315436
+    second: Fall2_91
+  - first:
+      213: 5590028758439981249
+    second: Fall2_92
+  - first:
+      213: 96795295322363603
+    second: Fall2_93
+  - first:
+      213: -4795417489338298546
+    second: Fall2_94
+  - first:
+      213: 436486685412161027
+    second: Fall2_95
+  - first:
+      213: 2367795945473442656
+    second: Fall2_96
+  - first:
+      213: -4719211701042053014
+    second: Fall2_97
+  - first:
+      213: -844556693814756924
+    second: Fall2_98
+  - first:
+      213: -9076248127578609917
+    second: Fall2_99
+  - first:
+      213: 3117674619606289080
+    second: Fall2_100
+  - first:
+      213: 1106788527967809865
+    second: Fall2_101
+  - first:
+      213: 4589544549956057819
+    second: Fall2_102
+  - first:
+      213: 2536377839971423676
+    second: Fall2_103
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fall2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 974
+        width: 72
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4132878a2656d7b0800000000000000
+      internalID: -5199873979090587316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 918
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fec3e42f93afc580800000000000000
+      internalID: -8804638842571993359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_2
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 494
+        width: 409
+        height: 363
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fffd4c622052ef360800000000000000
+      internalID: 7205237145009971199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_3
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 902
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da7c5e3233f56e90800000000000000
+      internalID: -7032947845948998957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_4
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 866
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963bce68e3ae69f90800000000000000
+      internalID: -6947107820899880087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_5
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 992
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effc5089ad78c9560800000000000000
+      internalID: 7321876467120721918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_6
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 946
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5744fafa169a0aa30800000000000000
+      internalID: 4224562687497946229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_7
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 992
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb490c4dc8c2fc270800000000000000
+      internalID: 8272880023879324862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_8
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 928
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f5c7cc872463f60800000000000000
+      internalID: 8013665673546588021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_9
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 898
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9bd1b4e3be8c490800000000000000
+      internalID: -7725666507973346885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_10
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 868
+        width: 111
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9af6a8197b63d80800000000000000
+      internalID: -8271221829898622550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_11
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 904
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf7cc3bece522310800000000000000
+      internalID: 1378768677801590714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_12
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 976
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bde42de99153ca80800000000000000
+      internalID: -8447818754466452039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_14
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 983
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef66c63c6f131820800000000000000
+      internalID: 2887686335710523360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_15
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 978
+        width: 29
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 761080cc0d28a35d0800000000000000
+      internalID: -3082007161693798041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_16
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 926
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd9dc4f40117b2f0800000000000000
+      internalID: -957277682808283695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_17
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 866
+        width: 87
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4538a93dd9f87c0800000000000000
+      internalID: -4066858406336310110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_18
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 878
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0ba87784b974120800000000000000
+      internalID: 2398056062143606977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_19
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 903
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133778c2bc162f9b0800000000000000
+      internalID: -5047864707075574991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_20
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 950
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2498fee4f720cf0800000000000000
+      internalID: -287527449195363591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_21
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 880
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22302894367354c0800000000000000
+      internalID: -4299963250946067926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_22
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 918
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3afe3396e347d000800000000000000
+      internalID: 60591777584708155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_23
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 519
+        width: 433
+        height: 346
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35974e6d64f61b990800000000000000
+      internalID: -7371988764985099949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_24
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 894
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3cb432b62ac6a60800000000000000
+      internalID: 7668682846542480317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_25
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 983
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f565751e47f823f0800000000000000
+      internalID: -925217808685111815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_26
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 888
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6539c0ffe99c40930800000000000000
+      internalID: 4108630444789764950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_28
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 952
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce6bd884faefc640800000000000000
+      internalID: 5102555238823063232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_29
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 945
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1702bd33c41f30440800000000000000
+      internalID: 4901026129099038833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_30
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 912
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161a35df9abb398c0800000000000000
+      internalID: -3993642105773514399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_31
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 888
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95fb2653e3deb4360800000000000000
+      internalID: 7155073284447584089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_33
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 97
+        width: 404
+        height: 121
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218b5ed41ac1b3c60800000000000000
+      internalID: 7798858658844358674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_34
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 888
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfe61155a7cb6990800000000000000
+      internalID: -7391594850554548304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_35
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 898
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f824aebeb6ee28ca0800000000000000
+      internalID: -6015984004926651761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_36
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 861
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3edc2b7c3349fe0800000000000000
+      internalID: -1183263869300251654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_37
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 926
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b92ad8d806a6c530800000000000000
+      internalID: 3874967086327015859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_38
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 846
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be95aa883f53d6f40800000000000000
+      internalID: 5723290021543959019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_39
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 837
+        width: 67
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868ed6c051d9f3260800000000000000
+      internalID: 7079549852978112616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_40
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 856
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13193793ba61e9ea0800000000000000
+      internalID: -5864224740130713295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_41
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 872
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2384e76a9188ba720800000000000000
+      internalID: 2858528032245565490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_42
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 900
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f25d2cec23b8760800000000000000
+      internalID: 7461113071282761599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_43
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 874
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e928a16df62f13f0800000000000000
+      internalID: -927980128508040731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_44
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 806
+        width: 35
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540b26c7e71d76370800000000000000
+      internalID: 8315845578145837125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_45
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 766
+        width: 229
+        height: 221
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893e83146236f2230800000000000000
+      internalID: 3616218041755952024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_46
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 846
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3034dd412884cbb0800000000000000
+      internalID: -4916655216560689093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_47
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 858
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9ebf0ccba2f03a0800000000000000
+      internalID: -6697087130696685092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_48
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 848
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1ffddaaeaf87570800000000000000
+      internalID: 8464791385489273259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_49
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 870
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040412621dce90590800000000000000
+      internalID: -7707368904235859904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_50
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 850
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0d765e14b761180800000000000000
+      internalID: -9144986470377336651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_51
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 30
+        width: 279
+        height: 853
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d7c0f6ed3b28990800000000000000
+      internalID: -7385142671006991037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_52
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 99
+        width: 395
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3fb28a4eb8d340a0800000000000000
+      internalID: -6898431892395999429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_53
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 950
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d1e72612a63e1b0800000000000000
+      internalID: -5628538417664090800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_54
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 964
+        width: 49
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42488e83b616e95a0800000000000000
+      internalID: -6512660897987001308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_55
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 798
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bd058e3971c2380800000000000000
+      internalID: -8994788431740478564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_56
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 826
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03faf2ab8708af5b0800000000000000
+      internalID: -5333809552658813136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_57
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 812
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82a5a18f836bd6c0800000000000000
+      internalID: -4117587966293597555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_58
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 770
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3804be005bec5c840800000000000000
+      internalID: 5243824617942630531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_59
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 770
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b012c294047da80800000000000000
+      internalID: -8442208293465552114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_60
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 570
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb19e5184256d54c0800000000000000
+      internalID: -4297167261977898562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_61
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 578
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aeeeb91cc6c31c80800000000000000
+      internalID: -8353114303934566748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_62
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 584
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c887c48912ae733e0800000000000000
+      internalID: -2073931673370855284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_63
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 596
+        width: 411
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbae79297475c6de0800000000000000
+      internalID: -1338599024322155843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_64
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 600
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0304146b990bf00800000000000000
+      internalID: 1130572514527817966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_65
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 570
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a106bdfdcdb3730800000000000000
+      internalID: 3980017549728291396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_66
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 566
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dabc245088f9c070800000000000000
+      internalID: 8127300232618490583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_67
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 560
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccdd3ef9058419a0800000000000000
+      internalID: -6263234903798850365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_68
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 262
+        width: 366
+        height: 325
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e5e062934bb1440800000000000000
+      internalID: 4907714376494898743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_69
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 560
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a89655a7ecaa730800000000000000
+      internalID: 4011245442941160000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_70
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 552
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728be6e7b57b0d8c0800000000000000
+      internalID: -3976476867377055705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_71
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 540
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a663abb7a425610800000000000000
+      internalID: 1608429912190249576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_72
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 524
+        width: 49
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5e9402eb617ae80800000000000000
+      internalID: -8167534393371793939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_73
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 526
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7a92967baab8b80800000000000000
+      internalID: -8391425775954712585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_74
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 544
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5360aa9032ff42d60800000000000000
+      internalID: 7864691375246804533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_75
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 514
+        width: 61
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b5be79c4da27630800000000000000
+      internalID: 3923388769871027088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_76
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 516
+        width: 5
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b9dca4d4df53320800000000000000
+      internalID: 2537212473502440349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_77
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 526
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f276ea45e9654d5d0800000000000000
+      internalID: -3038708610542704849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_78
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 528
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cf082f79df93010800000000000000
+      internalID: 1169244407329782924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_79
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 520
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0f36cc1cea8e080800000000000000
+      internalID: -9157877694876880683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_80
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 514
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd0a0aab7414f260800000000000000
+      internalID: 7130346631400656382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_81
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 520
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b7b3db62799e8f0800000000000000
+      internalID: -510710890090497219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_82
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 520
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1acea4983000c70800000000000000
+      internalID: 8935145548905488884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_83
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 260
+        width: 435
+        height: 262
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34518ed7ebb1d7640800000000000000
+      internalID: 5079246459713885507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_84
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 520
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6807f07eee47ad940800000000000000
+      internalID: 5321694479119249542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_85
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 500
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed3f8db3762982910800000000000000
+      internalID: 1812859822099985374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 260
+        width: 425
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91a4548cb99b45c0800000000000000
+      internalID: -4230118390031408741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_88
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 256
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3da6a23027a7ca0800000000000000
+      internalID: -6018372594105134145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_89
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 260
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2b8ab3431a3de30800000000000000
+      internalID: 4527139296148763311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_90
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 344
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5093178eee56dc3d0800000000000000
+      internalID: -3184777284704716539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_91
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 290
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf41d64e2aab4c30800000000000000
+      internalID: 4344753381262315436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_92
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 290
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0780fd985c39d40800000000000000
+      internalID: 5590028758439981249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_93
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 294
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d65e99eec2e75100800000000000000
+      internalID: 96795295322363603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_94
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 296
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f8b4e5331437db0800000000000000
+      internalID: -4795417489338298546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_95
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 254
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306fd29e356be0600800000000000000
+      internalID: 436486685412161027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_96
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 283
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0630e860ed91cd020800000000000000
+      internalID: 2367795945473442656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_97
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 346
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60858b16fdf18eb0800000000000000
+      internalID: -4719211701042053014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_98
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 278
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c93e7069288744f0800000000000000
+      internalID: -844556693814756924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_99
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 256
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3076f5e7a60ba0280800000000000000
+      internalID: -9076248127578609917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_100
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 253
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba42e26c84344b20800000000000000
+      internalID: 3117674619606289080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_101
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 326
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941bffa5d4a1c5f00800000000000000
+      internalID: 1106788527967809865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_102
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 256
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdaf5f4a37651bf30800000000000000
+      internalID: 4589544549956057819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_103
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 36
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb55ba70536033320800000000000000
+      internalID: 2536377839971423676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_13
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 101
+        width: 401
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f110ebc13f3ae50418d5ad98728205da
+      internalID: 8949260327981991544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_27
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 952
+        width: 97
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e2d02b3390db924883b61a438abf39d
+      internalID: -8466780102646848340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fall2_32
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 888
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29661ddb8c0a8644cbe7e4bfb42f7772
+      internalID: -8579900937823139728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 398ced8999525b44b806271f52957c2e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Fall2_0: -5199873979090587316
+      Fall2_1: -8804638842571993359
+      Fall2_10: -8271221829898622550
+      Fall2_100: 3117674619606289080
+      Fall2_101: 1106788527967809865
+      Fall2_102: 4589544549956057819
+      Fall2_103: 2536377839971423676
+      Fall2_11: 1378768677801590714
+      Fall2_12: -8447818754466452039
+      Fall2_13: 8949260327981991544
+      Fall2_14: 2887686335710523360
+      Fall2_15: -3082007161693798041
+      Fall2_16: -957277682808283695
+      Fall2_17: -4066858406336310110
+      Fall2_18: 2398056062143606977
+      Fall2_19: -5047864707075574991
+      Fall2_2: 7205237145009971199
+      Fall2_20: -287527449195363591
+      Fall2_21: -4299963250946067926
+      Fall2_22: 60591777584708155
+      Fall2_23: -7371988764985099949
+      Fall2_24: 7668682846542480317
+      Fall2_25: -925217808685111815
+      Fall2_26: 4108630444789764950
+      Fall2_27: -8466780102646848340
+      Fall2_28: 5102555238823063232
+      Fall2_29: 4901026129099038833
+      Fall2_3: -7032947845948998957
+      Fall2_30: -3993642105773514399
+      Fall2_31: 7155073284447584089
+      Fall2_32: -8579900937823139728
+      Fall2_33: 7798858658844358674
+      Fall2_34: -7391594850554548304
+      Fall2_35: -6015984004926651761
+      Fall2_36: -1183263869300251654
+      Fall2_37: 3874967086327015859
+      Fall2_38: 5723290021543959019
+      Fall2_39: 7079549852978112616
+      Fall2_4: -6947107820899880087
+      Fall2_40: -5864224740130713295
+      Fall2_41: 2858528032245565490
+      Fall2_42: 7461113071282761599
+      Fall2_43: -927980128508040731
+      Fall2_44: 8315845578145837125
+      Fall2_45: 3616218041755952024
+      Fall2_46: -4916655216560689093
+      Fall2_47: -6697087130696685092
+      Fall2_48: 8464791385489273259
+      Fall2_49: -7707368904235859904
+      Fall2_5: 7321876467120721918
+      Fall2_50: -9144986470377336651
+      Fall2_51: -7385142671006991037
+      Fall2_52: -6898431892395999429
+      Fall2_53: -5628538417664090800
+      Fall2_54: -6512660897987001308
+      Fall2_55: -8994788431740478564
+      Fall2_56: -5333809552658813136
+      Fall2_57: -4117587966293597555
+      Fall2_58: 5243824617942630531
+      Fall2_59: -8442208293465552114
+      Fall2_6: 4224562687497946229
+      Fall2_60: -4297167261977898562
+      Fall2_61: -8353114303934566748
+      Fall2_62: -2073931673370855284
+      Fall2_63: -1338599024322155843
+      Fall2_64: 1130572514527817966
+      Fall2_65: 3980017549728291396
+      Fall2_66: 8127300232618490583
+      Fall2_67: -6263234903798850365
+      Fall2_68: 4907714376494898743
+      Fall2_69: 4011245442941160000
+      Fall2_7: 8272880023879324862
+      Fall2_70: -3976476867377055705
+      Fall2_71: 1608429912190249576
+      Fall2_72: -8167534393371793939
+      Fall2_73: -8391425775954712585
+      Fall2_74: 7864691375246804533
+      Fall2_75: 3923388769871027088
+      Fall2_76: 2537212473502440349
+      Fall2_77: -3038708610542704849
+      Fall2_78: 1169244407329782924
+      Fall2_79: -9157877694876880683
+      Fall2_8: 8013665673546588021
+      Fall2_80: 7130346631400656382
+      Fall2_81: -510710890090497219
+      Fall2_82: 8935145548905488884
+      Fall2_83: 5079246459713885507
+      Fall2_84: 5321694479119249542
+      Fall2_85: 1812859822099985374
+      Fall2_86: -4230118390031408741
+      Fall2_87: -1403667823786336768
+      Fall2_88: -6018372594105134145
+      Fall2_89: 4527139296148763311
+      Fall2_9: -7725666507973346885
+      Fall2_90: -3184777284704716539
+      Fall2_91: 4344753381262315436
+      Fall2_92: 5590028758439981249
+      Fall2_93: 96795295322363603
+      Fall2_94: -4795417489338298546
+      Fall2_95: 436486685412161027
+      Fall2_96: 2367795945473442656
+      Fall2_97: -4719211701042053014
+      Fall2_98: -844556693814756924
+      Fall2_99: -9076248127578609917
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
